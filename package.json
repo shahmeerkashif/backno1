@@ -1,4 +1,14 @@
 {
+  "name": "onyx-monorepo",
+  "private": true,
+  "workspaces": [],
+  "scripts": {
+    "server": "cd onyx/server && npm run dev",
+    "client": "cd onyx/client && npm run dev"
+  }
+}
+
+{
   "name": "package",
   "version": "1.0.0",
   "description": "",
